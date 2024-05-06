@@ -14,7 +14,7 @@
 |EP02|Crear un tag, asignarlo a un post y ver en sitio| Administración de post| Zamir Narro |
 |EP03|Crear 2 post con mismo titulo y verificar que URL sean distintas| Administración de post| Zamir Narro | 
 |EP04|Crear post, verificar, eliminar post y verificar que no exista| Administración de post| Zamir Narro |
-|EP05|Cambiar URL del post| Administración de post| Zamir Narro |
+|EP05|Crear post, verificar, actualizar y verificar actualización| Administración de post| Zamir Narro |
 |EP06|Creación de suscriptores desde el portal administrativo| Administración de suscriptores desde el portal administrativo | Andrea Villamizar|
 |EP07|Eliminar suscriptor desde el portal administrativo | Administración de suscriptores desde el portal administrativo |Andrea Villamizar|
 |EP08|Filtrar suscriptores| Administración de suscriptores desde el portal administrativo |Andrea Villamizar|
