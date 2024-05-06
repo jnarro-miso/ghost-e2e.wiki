@@ -28,4 +28,20 @@
 |EP016|Verificar que la creación de tags sea exitosa| Administración de tags|Nelson Leonel Fonseca|
 |EP017|Verificar que la edición de tags sea exitosa| Administración de tags |Nelson Leonel Fonseca|
 |EP018|Verificar que la eliminación de tags sea exitosa| Administración de tags |Nelson Leonel Fonseca|
+
 ### Resumen PRO y CONTRAS de Kraken y Cypress
+
+#### Pros kraken
+- Permite manejo de multiples usuarios
+- Product owners, business analysts y stakeholders pueden escribir los casos de prueba
+- Diseñado para el uso del formato Gherkin
+#### Cons
+- Baja compatibilidad con arquitecturas ARM
+- La rehusaiblidad de los escenarios es menor en comparación con Cypress
+
+#### Pros Cypress
+- Framework bastante robusto, requiere poca configuración
+- Permite el uso de patrón Page Object Model lo cual facilita el entendimiento de los test cases y la reusabilidad
+#### Desventajas
+- No es posible simular multiples usuarios
+- Requiere conocimiento técnico para escribir y entender los casos de prueba
