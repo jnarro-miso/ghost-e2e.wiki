@@ -28,5 +28,4 @@
 |EP016|Verificar que la creación de tags sea exitosa| Administración de tags|Nelson Leonel Fonseca|
 |EP017|Verificar que la edición de tags sea exitosa| Administración de tags |Nelson Leonel Fonseca|
 |EP018|Verificar que la eliminación de tags sea exitosa| Administración de tags |Nelson Leonel Fonseca|
-### Resumen de PRO y CONTRAS de Kraken
-### Resumen de PRO y CONTRAS de Cypress
+### Resumen PRO y CONTRAS de Kraken y Cypress
