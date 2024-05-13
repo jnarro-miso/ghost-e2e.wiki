@@ -53,13 +53,15 @@
 
 | ID| Nombre Escenario |Funcionalidad | Responsable |Herramienta VRT
 | --- | --- | --- | --- | --- |
-|EP02|Crear un tag, asignarlo a un post y ver en sitio| Administración de post| Zamir Narro |BackstopJS
-|EP03|Crear 2 post con mismo titulo y verificar que URL sean distintas| Administración de post| Zamir Narro | BackstopJS
-|EP06|Creación de suscriptores desde el portal administrativo| Administración de suscriptores desde el portal administrativo | Andrea Villamizar|ResembleJS
-|EP07|Eliminar suscriptor desde el portal administrativo | Administración de suscriptores desde el portal administrativo |Andrea Villamizar|BackstopJS
-|EP09|Edición de suscriptores| Administración de suscriptores desde el portal administrativo |Andrea Villamizar|BackstopJS
-|EP011|Creación de nueva página| Administración de páginas |Angello Villegas|BackstopJS
-|EP013|Eliminación de nueva página| Administración de páginas |Angello Villegas|BackstopJS
+|EP02|Crear un tag, asignarlo a un post y ver en sitio| Administración de post| Zamir Narro |BackstopJS|
+|EP03|Crear 2 post con mismo titulo y verificar que URL sean distintas| Administración de post| Zamir Narro | BackstopJS|
+|EP06|Creación de suscriptores desde el portal administrativo| Administración de suscriptores desde el portal administrativo | Andrea Villamizar|ResembleJS|
+|EP07|Eliminar suscriptor desde el portal administrativo | Administración de suscriptores desde el portal administrativo |Andrea Villamizar|BackstopJS|
+|EP09|Edición de suscriptores| Administración de suscriptores desde el portal administrativo |Andrea Villamizar|BackstopJS|
+|EP011|Creación de nueva página| Administración de páginas |Angello Villegas|BackstopJS|
+|EP013|Eliminación de nueva página| Administración de páginas |Angello Villegas|BackstopJS|
+|EP016|Verificar que la creación de tags sea exitosa| Administración de tags|Nelson Leonel Fonseca| BackstopJS|
+|EP017|Verificar que la edición de tags sea exitosa| Administración de tags |Nelson Leonel Fonseca| BackstopJS|
 
 ### Resumen PRO y CONTRAS de BackstopJS y ResembleJS
 
