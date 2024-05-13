@@ -45,3 +45,32 @@
 #### Desventajas
 - No es posible simular multiples usuarios
 - Requiere conocimiento técnico para escribir y entender los casos de prueba
+
+
+## Entrega Semana 6
+
+### Funcionalidades y escenarios seleccionados
+
+| ID| Nombre Escenario |Funcionalidad | Responsable |Herramienta VRT
+| --- | --- | --- | --- | --- |
+|EP02|Crear un tag, asignarlo a un post y ver en sitio| Administración de post| Zamir Narro |BackstopJS
+|EP03|Crear 2 post con mismo titulo y verificar que URL sean distintas| Administración de post| Zamir Narro | BackstopJS
+|EP06|Creación de suscriptores desde el portal administrativo| Administración de suscriptores desde el portal administrativo | Andrea Villamizar|ResembleJS
+|EP07|Eliminar suscriptor desde el portal administrativo | Administración de suscriptores desde el portal administrativo |Andrea Villamizar|BackstopJS
+|EP09|Edición de suscriptores| Administración de suscriptores desde el portal administrativo |Andrea Villamizar|BackstopJS
+|EP011|Creación de nueva página| Administración de páginas |Angello Villegas|BackstopJS
+|EP013|Eliminación de nueva página| Administración de páginas |Angello Villegas|BackstopJS
+
+### Resumen PRO y CONTRAS de BackstopJS y ResembleJS
+#### Pros BackstopJS
+- 
+#### Cons BackstopJS
+- 
+
+#### Pros ResembleJS
+- 
+#### Desventajas ResembleJS
+- 
+
+### Indicendias:
+https://github.com/jnarro-miso/ghost-issue-tracker/issues
