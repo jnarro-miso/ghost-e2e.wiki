@@ -74,3 +74,8 @@
 
 ### Indicendias:
 https://github.com/jnarro-miso/ghost-issue-tracker/issues
+1. [[BUG] Defecto visual: vista previa no es visible durante la edición de la página](https://github.com/jnarro-miso/ghost-issue-tracker/issues/21)
+2. [[BUG] Defecto visual: No se evidencia la funcionalidad "filtrar miembros" ](https://github.com/jnarro-miso/ghost-issue-tracker/issues/22)
+3. [[BUG] Defecto visual: lista de páginas no tiene botón de edición](https://github.com/jnarro-miso/ghost-issue-tracker/issues/23)
+4. [[BUG] Defecto visual: No se confirma la eliminación de un usuario. ](https://github.com/jnarro-miso/ghost-issue-tracker/issues/24)
+5. [[BUG] Defecto visual: en la vista de páginas el filtro de tipo de acceso fue removido](https://github.com/jnarro-miso/ghost-issue-tracker/issues/25)
