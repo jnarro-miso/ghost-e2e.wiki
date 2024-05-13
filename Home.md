@@ -87,6 +87,9 @@
 - Se limita a comparación de imágenes
 - Su configuración es manual porque es solo una librería
 
+#### Video explicando
+[Link al video](https://drive.google.com/file/d/1Lscn8HZc_NKJn4h0A0oo2GJ5OToFIetE/view)
+
 ### Indicendias:
 https://github.com/jnarro-miso/ghost-issue-tracker/issues
 1. [[BUG] Defecto visual: vista previa no es visible durante la edición de la página](https://github.com/jnarro-miso/ghost-issue-tracker/issues/21)
