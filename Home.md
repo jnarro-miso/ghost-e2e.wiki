@@ -62,15 +62,28 @@
 |EP013|Eliminación de nueva página| Administración de páginas |Angello Villegas|BackstopJS
 
 ### Resumen PRO y CONTRAS de BackstopJS y ResembleJS
+
 #### Pros BackstopJS
-- 
-#### Cons BackstopJS
-- 
+- Provee una completa suite de pruebas y alta capacidad de customización
+- Genera tras la ejecución un reporte interactivo detallado que resalta las diferencias
+- Se puede configurar múltiples dispositivos y viewports. Es bueno para testing de responsive web design
+- Puedes definir múltiples escenarios en el archivo de configuración. Estos escenarios también pueden incluir acciones
+- Usa headless browser, lo cual lo hace ideal para integrar con herramientas de CI
+
+#### Desventajas BackstopJS
+- La configuración inicial requiere más trabajo
+- Está optimizado para Chrome. Su soporte para otros browsers es limitado
 
 #### Pros ResembleJS
-- 
+- Es flexible ya que trabaja tanto en el browser como en Node, por ello puede ser usado en amplio rango de aplicaciones
+- No es un testing framework y se puede integrar en otras herramientas de testing
+- Su API es sencilla y fácil de usar
+- No requiere mayor configuración inicial
+- Se puede configurar su nivel de tolerancia para las comparaciones
+
 #### Desventajas ResembleJS
-- 
+- Se limita a comparación de imágenes
+- Su configuración es manual porque es solo una librería
 
 ### Indicendias:
 https://github.com/jnarro-miso/ghost-issue-tracker/issues
