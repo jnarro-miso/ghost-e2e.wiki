@@ -87,7 +87,8 @@
 - Se limita a comparación de imágenes
 - Su configuración es manual porque es solo una librería
 
-#### Video explicando
+#### Decisiones sobre la implementación
+Aquí se pueden encontrar explicaciones sobre las diferentes decisiones tomadas durante el proceso de automatización 
 [Link al video](https://drive.google.com/file/d/1Lscn8HZc_NKJn4h0A0oo2GJ5OToFIetE/view)
 
 ### Indicendias:
