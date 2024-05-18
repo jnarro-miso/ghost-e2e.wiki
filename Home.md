@@ -98,3 +98,44 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 3. [[BUG] Defecto visual: lista de páginas no tiene botón de edición](https://github.com/jnarro-miso/ghost-issue-tracker/issues/23)
 4. [[BUG] Defecto visual: No se confirma la eliminación de un usuario. ](https://github.com/jnarro-miso/ghost-issue-tracker/issues/24)
 5. [[BUG] Defecto visual: en la vista de páginas el filtro de tipo de acceso fue removido](https://github.com/jnarro-miso/ghost-issue-tracker/issues/25)
+
+## Entrega Semana 7
+### ¿Cómo se generaron los 120 escenarios?
+_Descripción de las estrategias usadas y cómo se integran estas estrategias en los escenarios de pruebas. Se debe evidenciar en la descripción que se usan las tres estrategias solicitadas: pool de datos a-priori, pool de datos (pseudo) aleatorio dinámico y escenario aleatorio._
+
+***
+
+**_Los escenarios del #01 al #10 expuestos en la siguiente tabla_** fueron seleccionados en base a la evidente necesidad de datos para su ejecución. Para abordar estas necesidades, se implementaron tres estrategias de generación de datos solicitadas: a priori, (pseudo)aleatoria y totalmente aleatoria.
+
+Para el caso de los datos a priori en estos escenarios, se ha utilizado una API generada por Mockaroo, la cual proporciona tres conjuntos de datos que incluyen campos como "name", "email", "note", "nameTag", "colorTag" y "descriptionTag". Estos datos se inicializan en la función "before()" del documento correspondiente, garantizando así la disponibilidad de un pool de datos establecido antes del inicio de la ejecución de los escenarios, cumpliendo con la definición de datos a priori.
+
+La estrategia de generación de datos (pseudo)aleatorios para estos escenarios se implementó utilizando la biblioteca Faker. Se generó una semilla utilizando "faker.seed()", lo que permitió replicar los mismos conjuntos de datos en diferentes ejecuciones. Esto garantiza la consistencia de los datos generados y cumple con la definición de datos (pseudo)aleatorios.
+
+Por último, la estrategia de generación de datos totalmente aleatorios para estos escenarios también se llevó a cabo con Faker. En este caso, cada dato necesario para los escenarios se genera aleatoriamente en el momento de su solicitud. Esto asegura que cada ejecución produzca conjuntos de datos únicos y cumple con la definición de datos aleatorios.
+### Funcionalidades y escenarios seleccionados
+
+|  No | Nombre Escenario |A-priori| (pseudo) aleatorio |aleatorio| Responsable |
+| --- | --- | --- | --- | --- |--- |
+|Escenario #01|Creación de suscriptores desde el portal administrativo correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario #02|Creación de suscriptores desde el portal administrativo suministrando correo inválido.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario #03|Edición de suscriptores correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario #04|Edición de suscriptores incorrecto.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario #05|Editar descripción de portal principal| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario #06|Invitar un colaborador (staff) correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario #07|Invitar un colaborador (staff) con datos incorrectos| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario #08|Editar las Social Accounts| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario #09|Agregar tags correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario #10|Agregar tags con datos erróneos.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+
+### Indicendias (10):
+https://github.com/jnarro-miso/ghost-issue-tracker/issues
+1. [[BUG] Se permite caracteres especiales en el "nombre" al momento de crear un suscriptor](https://github.com/jnarro-miso/ghost-issue-tracker/issues/27)
+2. [[BUG] Se permite enviar la invitación a colaboradores a correos que no cumplen con formato válido para correo.](https://github.com/jnarro-miso/ghost-issue-tracker/issues/28)
+3. [[BUG] Se permite caracteres especiales en el "nombre" y "correo" al momento de editar un suscriptor](https://github.com/jnarro-miso/ghost-issue-tracker/issues/29)
+4. [[BUG] Se permite crear tags con nombre, slug y descripción con caracteres especiales](https://github.com/jnarro-miso/ghost-issue-tracker/issues/30)
+5. [[BUG] Metadata de la página permite URLs mal formateadas](https://github.com/jnarro-miso/ghost-issue-tracker/issues/26)
+6. []()
+7. []()
+8. []()
+9. []()
+10. []()
