@@ -105,7 +105,7 @@ _Descripción de las estrategias usadas y cómo se integran estas estrategias en
 
 ***
 
-**_Los escenarios del #01 al #10 expuestos en la siguiente tabla_** fueron seleccionados en base a la evidente necesidad de datos para su ejecución. Para abordar estas necesidades, se implementaron tres estrategias de generación de datos solicitadas: a priori, (pseudo)aleatoria y totalmente aleatoria.
+**_Los escenarios del #01 al #10 expuestos en la siguiente tabla y ubicados en estos documentos del repo [10Escenarios-a-piori.cy.js](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js), [10Escenarios-pseudoAleatorio.cy.js](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js), [10Escenarios-aleatorios.cy.js](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js)_** fueron seleccionados en base a la evidente necesidad de datos para su ejecución. Para abordar estas necesidades, se implementaron tres estrategias de generación de datos solicitadas: a priori, (pseudo)aleatoria y totalmente aleatoria.
 
 Para el caso de los datos a priori en estos escenarios, se ha utilizado una API generada por Mockaroo, la cual proporciona tres conjuntos de datos que incluyen campos como "name", "email", "note", "nameTag", "colorTag" y "descriptionTag". Estos datos se inicializan en la función "before()" del documento correspondiente, garantizando así la disponibilidad de un pool de datos establecido antes del inicio de la ejecución de los escenarios, cumpliendo con la definición de datos a priori.
 
