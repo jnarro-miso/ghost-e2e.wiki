@@ -161,7 +161,7 @@ Por último, la estrategia de generación de datos totalmente aleatorios para es
 
 
 
-### Indicendias (10):
+### Incidencias (10):
 https://github.com/jnarro-miso/ghost-issue-tracker/issues
 1. [[BUG] Se permite caracteres especiales en el "nombre" al momento de crear un suscriptor](https://github.com/jnarro-miso/ghost-issue-tracker/issues/27)
 2. [[BUG] Se permite enviar la invitación a colaboradores a correos que no cumplen con formato válido para correo.](https://github.com/jnarro-miso/ghost-issue-tracker/issues/28)
@@ -170,6 +170,6 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 5. [[BUG] Metadata de la página permite URLs mal formateadas](https://github.com/jnarro-miso/ghost-issue-tracker/issues/26)
 6. [[BUG] Sección "New page" permite horas de publicación invalidas](https://github.com/jnarro-miso/ghost-issue-tracker/issues/31)
 7. [[BUG] Sección "New Page" permite asignar fechas de publicación que ya pasaron](https://github.com/jnarro-miso/ghost-issue-tracker/issues/32)
-8. []()
-9. []()
-10. []()
+8. [[BUG] Slug de tag se recorta al llegar al máximo de caracteres](https://github.com/jnarro-miso/ghost-issue-tracker/issues/33)
+9. [[BUG] Permite crear tag con un emoji como nombre](https://github.com/jnarro-miso/ghost-issue-tracker/issues/34)
+10. [[BUG] Botón de Publicar no desaparece al limpiar campos de post](https://github.com/jnarro-miso/ghost-issue-tracker/issues/35)
