@@ -126,38 +126,38 @@ Por último, la estrategia de generación de datos totalmente aleatorios para es
 |Escenario #08|Editar las Social Accounts| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
 |Escenario #09|Agregar tags correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
 |Escenario #10|Agregar tags con datos erróneos.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-| Escenario 11 | Creación de nueva página | No | Si | No | Angello Villegas |
-| Escenario 12 | Eliminación de nueva página | No | Si | No | Angello Villegas |
-| Escenario 13 | Guardar Draft | No | Si | No | Angello Villegas | 
-| Escenario 14 | Editar página | No | Si | No | Angello Villegas |
-| Escenario 15 | Publicar página | No | Si | No | Angello Villegas |
-| Escenario 16 | Add tag to page | No | Si | No | Angello Villegas |
-| Escenario 17 | Add more than one tag to page | No | Si | No | Angello Villegas |
-| Escenario 18 | change default URI to page | No | Si | No | Angello Villegas |
-| Escenario 19 | Words counter works correctly | No | Si | No | Angello Villegas |
-| Escenario 20 | Excerpt text with 299 chars | No | No | Si | Angello Villegas |
-| Escenario 21 | Excerpt text with 300 chars | No | No | Si | Angello Villegas |
-| Escenario 22 | Excerpt text with 301 chars | No | No | Si | Angello Villegas |
-| Escenario 23 | Set publish date in correct format | No | No | Si | Angello Villegas |
-| Escenario 24 | Set publish date in incorrect format | No | No | Si | Angello Villegas |
-| Escenario 25 | Set publish hour in incorrect format | No | No | Si | Angello Villegas |
-| Escenario 26 | Add Facebook card title 299 chars long | No | No | Si | Angello Villegas |
-| Escenario 27 | Add Facebook card title 300 chars long | No | No | Si | Angello Villegas |
-| Escenario 28 | Add Facebook card title 301 chars long | No | No | Si | Angello Villegas |
-| Escenario 29 | Add Facebook card description 499 chars long | No | No | Si | Angello Villegas |
-| Escenario 30 | Add Facebook card description 500 chars long | No | No | Si | Angello Villegas |
-| Escenario 31 | Add Facebook card description 501 chars long | No | No | Si | Angello Villegas |
-| Escenario 32 | Add X card title 299 chars long | No | No | Si | Angello Villegas |
-| Escenario 33 | Add X card title 300 chars long | No | No | Si | Angello Villegas |
-| Escenario 34 | Add X card title 301 chars long | No | No | Si | Angello Villegas |
-| Escenario 35 | Add X card Description 499 chars long | No | No | Si | Angello Villegas |
-| Escenario 36 | Add X card Description 500 chars long | No | No | Si | Angello Villegas |
-| Escenario 37 | Add X card Description 501 chars long | No | No | Si | Angello Villegas |
+| Escenario 11 | Creación de nueva página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 12 | Eliminación de nueva página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 13 | Guardar Draft | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas | 
+| Escenario 14 | Editar página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 15 | Publicar página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 16 | Add tag to page | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 17 | Add more than one tag to page | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 18 | change default URI to page | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 19 | Words counter works correctly | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 20 | Excerpt text with 299 chars | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 21 | Excerpt text with 300 chars | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 22 | Excerpt text with 301 chars | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 23 | Set publish date in correct format | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 24 | Set publish date in incorrect format | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 25 | Set publish hour in incorrect format | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 26 | Add Facebook card title 299 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 27 | Add Facebook card title 300 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 28 | Add Facebook card title 301 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 29 | Add Facebook card description 499 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 30 | Add Facebook card description 500 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 31 | Add Facebook card description 501 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 32 | Add X card title 299 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 33 | Add X card title 300 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 34 | Add X card title 301 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 35 | Add X card Description 499 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 36 | Add X card Description 500 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 37 | Add X card Description 501 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
 | Escenario 38 | Set uri with special characters | Si | No | No | Angello Villegas |
-| Escenario 39 | Set uri with white spaces | Si | No | No | Angello Villegas |
-| Escenario 40 | Set invalid URL to metadata cononical URL | Si | No | No | Angello Villegas |
-| Escenario 41 | Set valid URL to metadata cononical URL | Si | No | No | Angello Villegas |
-| Escenario 42 | Set publish date to date that has already passed | Si | No | No | Angello Villegas |
+| Escenario 39 | Set uri with white spaces | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
+| Escenario 40 | Set invalid URL to metadata cononical URL | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
+| Escenario 41 | Set valid URL to metadata cononical URL | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
+| Escenario 42 | Set publish date to date that has already passed | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
 
 
 
