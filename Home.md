@@ -116,49 +116,78 @@ Por último, la estrategia de generación de datos totalmente aleatorios para es
 
 |  No | Nombre Escenario |A-priori| (pseudo) aleatorio |aleatorio| Responsable |
 | --- | --- | --- | --- | --- |--- |
-|Escenario #01|Creación de suscriptores desde el portal administrativo correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-|Escenario #02|Creación de suscriptores desde el portal administrativo suministrando correo inválido.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-|Escenario #03|Edición de suscriptores correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-|Escenario #04|Edición de suscriptores incorrecto.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-|Escenario #05|Editar descripción de portal principal| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-|Escenario #06|Invitar un colaborador (staff) correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-|Escenario #07|Invitar un colaborador (staff) con datos incorrectos| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-|Escenario #08|Editar las Social Accounts| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-|Escenario #09|Agregar tags correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-|Escenario #10|Agregar tags con datos erróneos.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
-| Escenario 11 | Creación de nueva página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
-| Escenario 12 | Eliminación de nueva página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
-| Escenario 13 | Guardar Draft | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas | 
-| Escenario 14 | Editar página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
-| Escenario 15 | Publicar página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
-| Escenario 16 | Add tag to page | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
-| Escenario 17 | Add more than one tag to page | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
-| Escenario 18 | change default URI to page | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
-| Escenario 19 | Words counter works correctly | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
-| Escenario 20 | Excerpt text with 299 chars | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 21 | Excerpt text with 300 chars | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 22 | Excerpt text with 301 chars | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 23 | Set publish date in correct format | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 24 | Set publish date in incorrect format | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 25 | Set publish hour in incorrect format | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 26 | Add Facebook card title 299 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 27 | Add Facebook card title 300 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 28 | Add Facebook card title 301 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 29 | Add Facebook card description 499 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 30 | Add Facebook card description 500 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 31 | Add Facebook card description 501 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 32 | Add X card title 299 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 33 | Add X card title 300 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 34 | Add X card title 301 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 35 | Add X card Description 499 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 36 | Add X card Description 500 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 37 | Add X card Description 501 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
-| Escenario 38 | Set uri with special characters | Si | No | No | Angello Villegas |
-| Escenario 39 | Set uri with white spaces | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
-| Escenario 40 | Set invalid URL to metadata cononical URL | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
-| Escenario 41 | Set valid URL to metadata cononical URL | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
-| Escenario 42 | Set publish date to date that has already passed | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
-
+|Escenario 01 - 03|Creación de suscriptores desde el portal administrativo correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario 04 - 06|Creación de suscriptores desde el portal administrativo suministrando correo inválido.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario 07 - 09|Edición de suscriptores correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario 10 - 12|Edición de suscriptores incorrecto.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario 13 - 15|Editar descripción de portal principal| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario 16 - 18|Invitar un colaborador (staff) correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario 19 - 21|Invitar un colaborador (staff) con datos incorrectos| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario 22 - 24|Editar las Social Accounts| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario 25 - 27|Agregar tags correctamente.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+|Escenario 28 - 30|Agregar tags con datos erróneos.| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js)| [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js) | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js) |Andrea Villamizar |
+| Escenario 31 | Creación de nueva página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 32 | Eliminación de nueva página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 33 | Guardar Draft | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas | 
+| Escenario 34 | Editar página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 35 | Publicar página | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 36 | Add tag to page | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 37 | Add more than one tag to page | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 38 | change default URI to page | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 39 | Words counter works correctly | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | Angello Villegas |
+| Escenario 40 | Excerpt text with 299 chars | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 41 | Excerpt text with 300 chars | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 42 | Excerpt text with 301 chars | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 43 | Set publish date in correct format | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 44 | Set publish date in incorrect format | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 45 | Set publish hour in incorrect format | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 46 | Add Facebook card title 299 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 47 | Add Facebook card title 300 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 48 | Add Facebook card title 301 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 49 | Add Facebook card description 499 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 50 | Add Facebook card description 500 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 51 | Add Facebook card description 501 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 52 | Add X card title 299 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 53 | Add X card title 300 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 54 | Add X card title 301 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 55 | Add X card Description 499 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 56 | Add X card Description 500 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 57 | Add X card Description 501 chars long | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | Angello Villegas |
+| Escenario 58 | Set uri with special characters | Si | No | No | Angello Villegas |
+| Escenario 59 | Set uri with white spaces | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
+| Escenario 60 | Set invalid URL to metadata cononical URL | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
+| Escenario 61 | Set valid URL to metadata cononical URL | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
+| Escenario 62 | Set publish date to date that has already passed | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/pages.cy.js) | No | No | Angello Villegas |
+| Escenario 63 | create a post, and a draft | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | Zamir Narro |
+| Escenario 64 | create a post, create a tag, and add the tag to the post | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | Zamir Narro |
+| Escenario 65 | creating two posts with the same title | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | Zamir Narro |
+| Escenario 66 | create a post, verify it is published, delete it, and verify it is deleted | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | Zamir Narro |
+| Escenario 67 | create a post, verify it is published, and update it | No | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | Zamir Narro |
+| Escenario 68 | create a post title with 255 chars | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | Zamir Narro |
+| Escenario 69 | not create a post title with 256 chars | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | Zamir Narro |
+| Escenario 70 | create a post content with 1000 chars | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | Zamir Narro |
+| Escenario 71 | create a post content with 5000 chars | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | Zamir Narro |
+| Escenario 72 | create a post content with 10000 chars | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | Zamir Narro |
+| Escenario 73 | create a tag with 191 chars, and add tag to a post | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | Zamir Narro |
+| Escenario 74 | not create a tag with 192 chars | No | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | Zamir Narro |
+| Escenario 75 | not create an empty post | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 76 | not be able to publish if type and then clear | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 76 | create a post with only title | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 77 | create a post with only content | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 78 | create a post with title and content | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 79 | create a post with a long title | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 80 | create a post with numbers as title | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 81 | create a post with special characters | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 82 | create a post with html injection as just text | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 83 | create a post with sql injection as just text | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 84 | create a post with multiple paragraphs | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 85 | create a post with markdown | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 86 | create a post with emojis in title | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 87 | create a post with emojis in content | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 88 | create a post with emojis in title and content | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 89 | not create a tag with emoji | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 90 | not create a tag with html injection | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
+| Escenario 91 | not create a tag with sql injection | [Si](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/posts.cy.js) | No | No | Zamir Narro |
 
 
 ### Incidencias (10):
