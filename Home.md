@@ -105,13 +105,16 @@ _Descripción de las estrategias usadas y cómo se integran estas estrategias en
 
 ***
 
-**_Los escenarios del #01 al #10 expuestos en la siguiente tabla y ubicados en estos documentos del repo [10Escenarios-a-piori.cy.js](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js), [10Escenarios-pseudoAleatorio.cy.js](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js), [10Escenarios-aleatorios.cy.js](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js)_** fueron seleccionados en base a la evidente necesidad de datos para su ejecución. Para abordar estas necesidades, se implementaron tres estrategias de generación de datos solicitadas: a priori, (pseudo)aleatoria y totalmente aleatoria.
+**_Los escenarios del #01 al #30 expuestos en la siguiente tabla y ubicados en estos documentos del repo [10Escenarios-a-piori.cy.js](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-a-piori.cy.js), [10Escenarios-pseudoAleatorio.cy.js](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-pseudoAleatorio.cy.js), [10Escenarios-aleatorios.cy.js](https://github.com/jnarro-miso/ghost-e2e/blob/main/cypress/e2e/10Escenarios-aleatorios.cy.js)_** fueron seleccionados en base a la evidente necesidad de datos para su ejecución. Para abordar estas necesidades, se implementaron tres estrategias de generación de datos solicitadas: a priori, (pseudo)aleatoria y totalmente aleatoria.
 
 Para el caso de los datos a priori en estos escenarios, se ha utilizado una API generada por Mockaroo, la cual proporciona tres conjuntos de datos que incluyen campos como "name", "email", "note", "nameTag", "colorTag" y "descriptionTag". Estos datos se inicializan en la función "before()" del documento correspondiente, garantizando así la disponibilidad de un pool de datos establecido antes del inicio de la ejecución de los escenarios, cumpliendo con la definición de datos a priori.
 
 La estrategia de generación de datos (pseudo)aleatorios para estos escenarios se implementó utilizando la biblioteca Faker. Se generó una semilla utilizando "faker.seed()", lo que permitió replicar los mismos conjuntos de datos en diferentes ejecuciones. Esto garantiza la consistencia de los datos generados y cumple con la definición de datos (pseudo)aleatorios.
 
 Por último, la estrategia de generación de datos totalmente aleatorios para estos escenarios también se llevó a cabo con Faker. En este caso, cada dato necesario para los escenarios se genera aleatoriamente en el momento de su solicitud. Esto asegura que cada ejecución produzca conjuntos de datos únicos y cumple con la definición de datos aleatorios.
+
+Sumado a ello, en los escenarios relacionados a la funcionalidad de posts y tags se hizo uso de un pool de datos a priori para probar datos inválidos y casos de frontera, ya que la data a priori permitió un mayor control sobre este tipo de casos que uno desea probar. Se probó el usó de datos pseudoaleatorios con Faker para crear posts con determinada cantidad de caracteres en título o contenido; en este caso si bien Faker brinda datos aleatorios, la cantidad de los dígitos está restringida en dichos casos de prueba por lo que no son totalmente aleatorias. Por último, se realizó algunas pruebas con campos totalmente aleatorios con Faker para los campos del post. 
+
 ### Funcionalidades y escenarios seleccionados
 
 |  No | Nombre Escenario |A-priori| (pseudo) aleatorio |aleatorio| Responsable |
