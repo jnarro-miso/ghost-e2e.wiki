@@ -135,7 +135,7 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 4. [[BUG] Se permite crear tags con nombre, slug y descripción con caracteres especiales](https://github.com/jnarro-miso/ghost-issue-tracker/issues/30)
 5. [[BUG] Metadata de la página permite URLs mal formateadas](https://github.com/jnarro-miso/ghost-issue-tracker/issues/26)
 6. [[BUG] Sección "New page" permite horas de publicación invalidas](https://github.com/jnarro-miso/ghost-issue-tracker/issues/31)
-7. []()
+7. [[BUG] Sección "New Page" permite asignar fechas de publicación que ya pasaron](https://github.com/jnarro-miso/ghost-issue-tracker/issues/32)
 8. []()
 9. []()
 10. []()
