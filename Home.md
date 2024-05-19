@@ -134,7 +134,7 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 3. [[BUG] Se permite caracteres especiales en el "nombre" y "correo" al momento de editar un suscriptor](https://github.com/jnarro-miso/ghost-issue-tracker/issues/29)
 4. [[BUG] Se permite crear tags con nombre, slug y descripción con caracteres especiales](https://github.com/jnarro-miso/ghost-issue-tracker/issues/30)
 5. [[BUG] Metadata de la página permite URLs mal formateadas](https://github.com/jnarro-miso/ghost-issue-tracker/issues/26)
-6. []()
+6. [[BUG] Sección "New page" permite horas de publicación invalidas](https://github.com/jnarro-miso/ghost-issue-tracker/issues/31)
 7. []()
 8. []()
 9. []()
