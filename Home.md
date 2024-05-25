@@ -225,3 +225,5 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 12. [[BUG] Validación de Campos de formulario para crear 'member' no se realiza mientras se completa el formulario](https://github.com/jnarro-miso/ghost-issue-tracker/issues/47)
 13. [[BUG] Se permite la creación de un "member" con un emoji como nombre.](https://github.com/jnarro-miso/ghost-issue-tracker/issues/48)
 14. [[BUG] No hay confirmación de 'eliminación exitosa' de un miembro.](https://github.com/jnarro-miso/ghost-issue-tracker/issues/49)
+15. [[BUG] Defecto visual en vista al consultar la actividad de los 'member' en dimensión 430x932](https://github.com/jnarro-miso/ghost-issue-tracker/issues/50)
+16. [[BUG] Defecto visual en vista al consultar el detalle de una actividad en específico de un 'member' en dimensión 430x932](https://github.com/jnarro-miso/ghost-issue-tracker/issues/51)
