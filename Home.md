@@ -1,10 +1,11 @@
 # Pruebas automatizadas de software
-## Entrega Semana 5
+
 ### Integrantes del equipo:
 * Andrea Villamizar - af.villamizarr1@uniandes.edu.co
 * Angello Villegas - a.villegasc2@uniandes.edu.co
-* Nelson Leonel Fonseca - n.fonsecao@uniandes.edu.co
 * Zamir Narro - j.narro@uniandes.edu.co
+
+## Entrega Semana 5
 
 ### Funcionalidades y escenarios seleccionados
 
@@ -205,3 +206,22 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 8. [[BUG] Slug de tag se recorta al llegar al máximo de caracteres](https://github.com/jnarro-miso/ghost-issue-tracker/issues/33)
 9. [[BUG] Permite crear tag con un emoji como nombre](https://github.com/jnarro-miso/ghost-issue-tracker/issues/34)
 10. [[BUG] Botón de Publicar no desaparece al limpiar campos de post](https://github.com/jnarro-miso/ghost-issue-tracker/issues/35)
+
+## Entrega Semana 8 (Final)
+
+### Incidencias (15 requeridas):
+https://github.com/jnarro-miso/ghost-issue-tracker/issues
+1. [[BUG] Dark mode no funciona en mobile](https://github.com/jnarro-miso/ghost-issue-tracker/issues/36)
+2. [[BUG] Publish hour no alerta cuando está mal formateada en mobile](https://github.com/jnarro-miso/ghost-issue-tracker/issues/37)
+3. [[BUG] Permite añadir URL incorrecta al menú de navegación](https://github.com/jnarro-miso/ghost-issue-tracker/issues/38)
+4. [[BUG] Error no manejado al agregar URL incorrecta a la sección "Add Recomendations"](https://github.com/jnarro-miso/ghost-issue-tracker/issues/39)
+5. [[BUG] Embeddable signup cannot be closed on Mobile](https://github.com/jnarro-miso/ghost-issue-tracker/issues/40)
+6. [[BUG] Mobile: Permite crear tag con un emoji como nombre](https://github.com/jnarro-miso/ghost-issue-tracker/issues/41)
+7. [[BUG] Mobile: Botón de Publicar no desaparece al limpiar campos de post](https://github.com/jnarro-miso/ghost-issue-tracker/issues/42)
+8. [[BUG] Mobile: Defecto visual al cancelar luego de modificar URL](https://github.com/jnarro-miso/ghost-issue-tracker/issues/43)
+9. [[BUG] Mobile: Tags se guardan pese a descartar cambios](https://github.com/jnarro-miso/ghost-issue-tracker/issues/44)
+10. [[BUG] Mobile: Feedback al eliminar único autor no corresponde](https://github.com/jnarro-miso/ghost-issue-tracker/issues/45)
+11. [[BUG] Textos de botones pueden desaparecer al customizar](https://github.com/jnarro-miso/ghost-issue-tracker/issues/46)
+12. [[BUG] Validación de Campos de formulario para crear 'member' no se realiza mientras se completa el formulario](https://github.com/jnarro-miso/ghost-issue-tracker/issues/47)
+13. [[BUG] Se permite la creación de un "member" con un emoji como nombre.](https://github.com/jnarro-miso/ghost-issue-tracker/issues/48)
+14. [[BUG] No hay confirmación de 'eliminación exitosa' de un miembro.](https://github.com/jnarro-miso/ghost-issue-tracker/issues/49)
