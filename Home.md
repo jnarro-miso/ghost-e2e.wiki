@@ -227,3 +227,7 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 14. [[BUG] No hay confirmación de 'eliminación exitosa' de un miembro.](https://github.com/jnarro-miso/ghost-issue-tracker/issues/49)
 15. [[BUG] Defecto visual en vista al consultar la actividad de los 'member' en dimensión 430x932](https://github.com/jnarro-miso/ghost-issue-tracker/issues/50)
 16. [[BUG] Defecto visual en vista al consultar el detalle de una actividad en específico de un 'member' en dimensión 430x932](https://github.com/jnarro-miso/ghost-issue-tracker/issues/51)
+
+### Retrospectiva [DAKI](https://miro.com/app/board/uXjVNgWermk=/?share_link_id=175210161739):
+
+<img width="1344" alt="Screenshot 2024-05-25 at 6 45 51 PM" src="https://github.com/jnarro-miso/ghost-e2e/assets/158114304/4f12c770-5232-4419-9a13-d374451f2d8c">
