@@ -209,8 +209,14 @@ https://github.com/jnarro-miso/ghost-issue-tracker/issues
 
 ## Entrega Semana 8 (Final)
 
+### Estrategia de pruebas
+
+- [Enlace a estrategia de pruebas](https://docs.google.com/document/d/1u-n7Z2IaWeknJUJ6iKhEp1PLmpd29QIy/edit?usp=sharing&ouid=102224519642465841892&rtpof=true&sd=true)
+- [Enlace a inventario de pruebas exploratorias](https://docs.google.com/spreadsheets/d/19L4JDw__Jc4Bfdi0xypAJDMdTcp0zhWD/edit?usp=sharing&ouid=102224519642465841892&rtpof=true&sd=true)
+- [Enlace a video de presentación de estrategia y resultados](https://drive.google.com/file/d/1VzyaqnIgmLIJi2Umj4Cj5vS7FXn4i3UJ/view?usp=sharing)
+
 ### Incidencias (15 requeridas):
-https://github.com/jnarro-miso/ghost-issue-tracker/issues
+Issue tracker: https://github.com/jnarro-miso/ghost-issue-tracker/issues
 1. [[BUG] Dark mode no funciona en mobile](https://github.com/jnarro-miso/ghost-issue-tracker/issues/36)
 2. [[BUG] Publish hour no alerta cuando está mal formateada en mobile](https://github.com/jnarro-miso/ghost-issue-tracker/issues/37)
 3. [[BUG] Permite añadir URL incorrecta al menú de navegación](https://github.com/jnarro-miso/ghost-issue-tracker/issues/38)
